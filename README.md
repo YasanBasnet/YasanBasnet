@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D0A,50:14532D,100:22C55E&height=230&section=header&text=Yasan%20Basnet&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D0A,50:14532D,100:22C55E&height=230&section=header&text=Yasan%20Basnet&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Future%20Software%20Developer&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=4ADE80&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Python+%26+Django+Learner;Exploring+Backend+Development;Building+Real-World+Projects;Learning+Something+New+Every+Day" />
 
