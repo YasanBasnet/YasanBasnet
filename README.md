@@ -1,27 +1,63 @@
-<h1 align="center">Hi 👋, I'm Yasan Basnet</h1>
-<h3 align="center">I'm passionate about learning programming, building real-world projects, and improving my problem-solving skills. Currently exploring backend development and software engineering.</h3>
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C3EF4&height=200&section=header&text=Yasan%20Basnet&fontSize=60&animation=fadeIn&fontAlignY=40&desc=Computer%20Engineering%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=60&descAlign=50&fontColor=ffffff" width="100%" alt="Header" />
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yasanbasnet&label=Profile%20views&color=0e75b6&style=flat" alt="yasanbasnet" /> </p>
-
-- 🔭 I’m currently working on [Django Learning Projects](https://github.com/YasanBasnet/Django-Learning.git)
-
-- 🌱 I’m currently learning **Python, Django, PostgreSQL, Git & GitHub, HTML, CSS, and JavaScript.**
-
-- 📫 How to reach me **basnetyasan0000@gmail.com**
-
-- ⚡ Fun fact **I believe in learning by building projects and improving a little every day!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yasan basnet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yasan basnet" height="30" width="40" /></a>
-<a href="https://fb.com/yasan basnet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="yasan basnet" height="30" width="40" /></a>
-<a href="https://instagram.com/mr_yasan_01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mr_yasan_01" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/yasan basnet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="yasan basnet" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/YasanBasnet">
+    <img src="https://img.shields.io/badge/GitHub-6C3EF4?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:basnetyasan0000@gmail.com">
+    <img src="https://img.shields.io/badge/Email-6C3EF4?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/mr_yasan_01">
+    <img src="https://img.shields.io/badge/Instagram-6C3EF4?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=YasanBasnet&label=Profile%20Views&color=6C3EF4&style=for-the-badge" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yasanbasnet&show_icons=true&locale=en" alt="yasanbasnet" /></p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C3EF4&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student;Python+%26+Django+Learner;Exploring+Backend+Development;Building+Real-World+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yasanbasnet&" alt="yasanbasnet" /></p>
+<br/>
+
+## 👨‍💻 About Me
+
+- 🎓 I'm a **Computer Engineering Student** passionate about technology and software development.
+- 💻 I enjoy learning programming, building real-world projects, and improving my problem-solving skills.
+- 🌱 Currently focusing on **Python, Django, PostgreSQL, and Backend Development**.
+- 🔭 I'm currently working on [Django Learning Projects](https://github.com/YasanBasnet/Django-Learning).
+- 🤝 Interested in collaborating on beginner-friendly projects and open-source contributions.
+- 📫 Reach me at **basnetyasan0000@gmail.com**.
+- ⚡ Fun fact: I believe in learning by building projects and improving a little every day!
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs" />
+
+### Web Development
+<img src="https://skillicons.dev/icons?i=html,css,django,nodejs,react" />
+
+### Databases
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,figma,matlab,androidstudio" />
+
+</div>
+
+---
+
+## 🚀 My Projects
+
+<div align="center">
+
+<a href="https://github.com/YasanBasnet/Django-Learning">
+  <img src="https://github-read
