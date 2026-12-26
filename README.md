@@ -55,6 +55,9 @@
 
 ---
 
+<p align="center">
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/YasanBasnet/YasanBasnet/output/snake.svg">
+</p>
 ## 🚀 My Projects
 
 <div align="center">
